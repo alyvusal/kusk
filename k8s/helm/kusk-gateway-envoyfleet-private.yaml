@@ -1,0 +1,3 @@
+service:
+  type: ClusterIP
+fullnameOverride: kusk-gateway-private-envoy-fleet

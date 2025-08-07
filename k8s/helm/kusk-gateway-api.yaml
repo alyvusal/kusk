@@ -1,0 +1,4 @@
+envoyfleet:
+  name: kusk-gateway-private-envoy-fleet  # dashboard & api should be same
+  # name: kusk-gateway-public-envoy-fleet  # dashboard & api should be same
+  namespace: kusk-system

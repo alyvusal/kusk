@@ -1,0 +1,25 @@
+openapi: 3.0.0
+# envoyFleetNamespace: kusk-system
+# envoyFleetName: kusk-gateway-public-envoy-fleet
+info:
+  title: simple-api
+  version: 0.1.0
+x-kusk:
+  # mocking:
+  #   enabled: true
+  upstream:
+    service:
+      name: hello-world-svc
+      namespace: default
+      port: 8080
+paths:
+  /hello:
+    get:
+      responses:
+        '200':
+          description: A simple hello world!
+          content:
+            text/plain:
+              schema:
+                type: string
+              example: Hello from a real app mocked response!
